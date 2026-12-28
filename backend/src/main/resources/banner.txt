@@ -1,0 +1,11 @@
+
+  ____              ___                ____  _                _
+ |  _ \  _____   __/ _ \ _ __  ___    / ___|| |__   __ _  ___| | __
+ | | | |/ _ \ \ / / | | | '_ \/ __|   \___ \| '_ \ / _` |/ __| |/ /
+ | |_| |  __/\ V /| |_| | |_) \__ \    ___) | | | | (_| | (__|   <
+ |____/ \___| \_/  \___/| .__/|___/   |____/|_| |_|\__,_|\___|_|\_\
+                        |_|
+  Project 05 · ShackPulse API · Build Tools Module · https://devopsshack.com
+  © 2026 DevOps Shack. Created by Aditya Jaiswal for DevOps Shack training.
+  Spring Boot ${spring-boot.version}
+
